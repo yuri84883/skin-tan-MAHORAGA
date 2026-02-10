@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahoraga V1 Tank Mod | L4D2 - YuriJGGamingTech</title>
+    <meta name="description" content="Descarga el mod de Mahoraga (Jujutsu Kaisen) para el Tank en Left 4 Dead 2. Creado por YuriJGGamingTech.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="logo-section">
+                <a href="https://www.youtube.com/@yuri-bd6vr" target="_blank" rel="noopener" aria-label="Visitar canal de YouTube">
+                    <img src="images/logo.jpg" alt="Logo YuriJGGamingTech" class="corner-logo">
+                </a>
+                <h2 class="big-subscribe-text">¡Suscríbete y apoya el contenido! Gracias.</h2>
+            </div>
+        </div>
+        
+        <div class="header-main-title">
+            <h1>MAHORAGA <span class="version-tag">V1</span></h1>
+            <p>Reemplazo de Skin para el Tank — Left 4 Dead 2</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="mod-card">
+            <section class="description-section">
+                <h2>Descripción del Mod</h2>
+                
+                <div class="video-preview">
+                    <div class="image-grid" role="list">
+                        <img src="images/dibujo1.jpg" alt="Mahoraga Tank Vista Frontal" class="grid-img" onclick="openModal(this.src)" role="listitem">
+                        <img src="images/dibujo2.jpg" alt="Mahoraga Tank Vista Lateral" class="grid-img" onclick="openModal(this.src)" role="listitem">
+                        <img src="images/dibujo3.jpg" alt="Mahoraga Tank en Acción" class="grid-img" onclick="openModal(this.src)" role="listitem">
+                        <img src="images/dibujo4.jpg" alt="Mahoraga Tank Detalle" class="grid-img" onclick="openModal(this.src)" role="listitem">
+                    </div>
+                    <p class="hint-text">💡 Haz clic en las imágenes para ampliar</p>
+                </div>
+                
+                <p class="description-text">
+                    Transforma tu experiencia en <strong>Left 4 Dead 2</strong> con el General Divino de las Ocho Espadas, Divergente Sila: <strong>Mahoraga</strong> de <em>Jujutsu Kaisen</em>. Este mod reemplaza completamente al Tank con un modelo fiel y detallado.
+                </p>
+            </section>
+            
+            <section class="features">
+                <div class="feature-item">
+                    <h3>Características</h3>
+                    <ul>
+                        <li>Modelo 3D optimizado para L4D2.</li>
+                        <li>Texturas de alta calidad y resolución.</li>
+                        <li>Rigging adaptado perfectamente al esqueleto original.</li>
+                    </ul>
+                </div>
+                <div class="feature-item">
+                    <h3>Detalles Técnicos</h3>
+                    <ul>
+                        <li><strong>Compatibilidad:</strong> Todos los modelos de Tank.</li>
+                        <li><strong>Modo:</strong> Online y Servidores Locales.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <hr class="separator">
+
+            <section class="install-section">
+                <h3>Guía de Instalación</h3>
+                <ol>
+                    <li>Descarga el archivo <code>.vpk</code> desde el botón inferior.</li>
+                    <li>Mueve el archivo a: <code>...\left4dead2\left4dead2\addons</code></li>
+                    <li>¡Inicia el juego y disfruta del caos!</li>
+                </ol>
+            </section>
+
+            <section class="tutorial-container">
+                <h3>¿Cómo saltar el acortador?</h3>
+                <div class="video-wrapper">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/ssnAcUUIK3o" 
+                        title="Tutorial Acortador" frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen></iframe>
+                </div>
+                <div class="shortcut-info">
+                    <p>Si tienes problemas con la publicidad de <strong>fc.lc</strong>, sigue los pasos del video anterior.</p>
+                </div>
+            </section>
+
+            <div class="download-area">
+                <a href="https://fc-lc.xyz/H4sidIo" class="btn-download" rel="nofollow">DESCARGAR MOD AHORA</a>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2026 YuriJGGamingTech — Comunidad L4D2</p>
+    </footer>
+
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="imgFull" alt="Imagen ampliada">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
